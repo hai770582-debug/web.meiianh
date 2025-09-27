@@ -1,0 +1,25 @@
+ul.admincp_list {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+ul.admincp_list li {
+    float: left;
+    margin: 6px;
+}
+.clear{
+    clear:both;
+}
+h3.titel_admin {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: chocolate;
+}
+.wrapper{
+    border:1px solid #000;
+    height: auto;
+    width: 90%;
+    margin:0 auto;
+}

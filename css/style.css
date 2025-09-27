@@ -1,0 +1,316 @@
+body{
+    margin:0;
+    padding: 0;
+}
+.wrapper{
+    border:1px solid #000;
+    height: auto;
+    width: 90%;
+    margin:0 auto;
+}
+.chitiet_sanpham {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px; /* khoảng cách giữa ảnh và thông tin */
+}
+
+.hinhanh_sanpham {
+    width: 300px; /* hoặc giữ nguyên 200px */
+    flex-shrink: 0;
+}
+.table-giohang {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    background: #f8f8ff;
+    font-size: 15px;
+    box-shadow: 0 2px 8px rgba(40,40,40,.07);
+}
+
+.table-giohang th, .table-giohang td {
+    border: 1px solid #9ac7e3;
+    padding: 12px 10px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.table-giohang th {
+    background: #bde0fe;
+    color: #4a3c8c;
+    font-weight: bold;
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+.table-giohang tr:nth-child(even) {
+    background: #e6f2ff;
+}
+
+.table-giohang tr:hover {
+    background: #ffe5ec;
+   
+}
+
+.table-giohang img {
+    max-width: 60px;
+    max-height: 60px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(60,60,60,.12);
+}
+
+.info_sanpham {
+    flex: 1;
+}
+input.themgiohang {
+    border: none;
+    background: pink;
+    height: 30px;
+    color: darkorchid;
+    font-weight: bolder;
+    cursor: pointer;
+}
+.header{
+    background-image: url("../img/meiianh.png");
+    border:1px solid #ff99ff;
+    height: 200px;
+    width: 100%;
+    
+}
+.menu{
+    border:1px solid #99ffff;
+    height: 50px;
+    width: 100%;
+    background: #c5e942;
+}
+
+ul.list.menu {
+    padding: 0;
+    width: 60%;
+    list-style: none;
+    margin: 0 auto;
+}
+ul.list.menu li {
+    float: left;
+    margin: 5px;
+    padding: 5px;
+    line-height: 20px;
+}
+ul.list.menu li:hover {
+    background: aliceblue;
+}
+ul.list.menu li a {
+    text-decoration: none;
+    text-align: center;
+    color: brown;
+}
+#main{
+    border:1px solid #99ff66;
+    height: auto;
+    width: 100%;
+    
+}
+.sidebar{
+    border:1px solid #000;
+    height: auto;
+    width: 20%;
+    margin-top:5px ;
+    margin-left: 5px;
+    float: left;
+}
+ul.list.sidebar {
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    border: 1px solid #333;
+    list-style: none;
+    line-height: 50px;
+}
+ul.list.sidebar li {
+    margin: 5px;
+    padding: 5px;
+    
+}
+ul.list.sidebar li:hover {
+    background: aliceblue;
+}
+ul.list.sidebar li a {
+    text-decoration: none;
+    text-align: left;
+    color: brown;
+    display: block;
+}
+.maincontent {
+    width: 78%;
+    margin-top: 5px;
+    margin-left: 15px;
+    float: left;
+ 
+    min-height: 50px; 
+}
+
+ul.product.list li img {
+    width: 100%;
+    height: 200px;
+}
+
+ul.product.list li {
+    width: 18%;
+    border: 1px dashed #000;
+    margin: 5px;
+    float: left;
+    background: #99ffff;
+    height: auto;
+}
+ul.product.list {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    width: 100%;
+}
+p.title.product {
+    text-align: center;
+    color: blueviolet;
+    font-size: 16px;
+    font-weight: bold;
+        display: flex;
+    align-items: flex-start;
+}
+p.price.product {
+    text-align: center;
+    color: red;
+    font-size: 19px;
+    font-weight: bold;
+}
+/* 1. Bao bọc Form và Căn giữa Form */
+.form-dangky-wrapper {
+    margin: 10px 30px 0;
+    float: left;
+}
+/* 2. Thiết kế bảng Form chính */
+.table-dangky {
+    width: 450px; 
+    /* Thêm thuộc tính này để loại bỏ bất kỳ khoảng trống nào giữa các ô */
+    border-collapse: collapse;
+    border: none; /* Bỏ khung chính của bảng */
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+ 
+}
+
+.table-dangky td {
+    border: none; /* Bỏ khung của các ô (cell) */
+    padding: 10px 0;
+    font-size: 16px;
+    color: #333;
+    text-align: left; 
+}
+
+/* 3. Thiết kế Input Fields */
+.table-dangky input[type="text"],
+.table-dangky input[type="password"] {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.table-dangky input[type="text"]:focus,
+.table-dangky input[type="password"]:focus {
+    border-color: #ff69b4; /* Highlight màu hồng khi focus */
+    outline: none;
+}
+
+/* 4. Thiết kế Nút Đăng Ký */
+.dangky-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #ff69b4; /* Màu hồng thương hiệu */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.dangky-button:hover {
+    background-color: #ff3399;
+}
+
+.table-giohang td:nth-child(5) a {
+    text-decoration: none; 
+    color: #4a3c8c;        
+    font-size: 1.2em;      
+    margin: 0 4px;         
+    display: inline-block; 
+    padding: 2px 0;
+}
+
+
+i.fa-solid.fa-square-plus, i.fa-solid.fa-square-minus{
+    cursor: pointer;
+    font-size: 18px; 
+}
+
+.table-giohang td:nth-child(5) a:hover {
+    color: pink; 
+    opacity: 0.8;
+}
+/* Áp dụng cho liên kết TĂNG (dấu cộng) khi đang được nhấp (active) */
+.table-giohang td:nth-child(5) a[href*="cong"]:active i.fa-square-plus {
+    color: green !important; /* Đặt màu xanh lá cây khi người dùng giữ chuột */
+}
+
+/* Áp dụng cho liên kết GIẢM (dấu trừ) khi đang được nhấp (active) */
+.table-giohang td:nth-child(5) a[href*="tru"]:active i.fa-square-minus {
+    color: rgb(255, 0, 0) !important; /* Ví dụ: Đặt màu cam khi nhấn giảm */
+}
+
+/* 4. Định dạng chung cho cột Quản lý (để nút Xóa dễ nhìn hơn) */
+.table-giohang td:nth-child(8) a {
+    color: #cc0000; /* Màu đỏ cho nút Xóa */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s; 
+}
+
+.table-giohang td:nth-child(8) a:hover {
+    color: #ff3333;
+    text-decoration: underline;
+}
+h3 {
+    color: purple;
+    font-weight: bold;
+}
+.footer {
+    border: 1px solid #ff0000;
+    height: 50px;
+    width: 100%;
+    background: #f4f41a;
+
+    left: 0;
+  
+    z-index: 99;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+p.footer.copyright {
+    text-align: center;
+    color: blue;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-size: 20px;
+    line-height: 50px;
+}
+.clear{
+    clear: both;
+}
